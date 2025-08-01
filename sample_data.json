@@ -1,0 +1,20 @@
+{
+    "lost_items": [
+        {
+            "id": 1,
+            "category": "Electronics",
+            "description": "Black Samsung phone",
+            "location": "Library",
+            "date": "2025-08-01"
+        }
+    ],
+    "found_items": [
+        {
+            "id": 101,
+            "category": "Electronics",
+            "description": "Phone found near library",
+            "location": "Library",
+            "date": "2025-08-01"
+        }
+    ]
+}
